@@ -1,10 +1,10 @@
-# ChatConnect 💬
+# ChatConnect 
 
 ChatConnect is a real-time, modern web chat application built using **Django Channels (WebSockets)** on the backend and **React (Vite)** on the frontend. The project features a premium glassmorphic dark user interface, instant messaging, user search, friend systems, and profile customisation.
 
 ---
 
-## 📸 Screenshots & Workflow
+##  Screenshots & Workflow
 
 ### 1. Main Dashboard
 Once logged in, the user is greeted by the ChatConnect dashboard showing their profile information, active friend list, and actions to chat or manage friendships.
@@ -30,7 +30,7 @@ Users can easily update their username and email address from the Edit Profile s
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 ### Backend
 *   **Django** (Python Framework)
@@ -45,7 +45,7 @@ Users can easily update their username and email address from the Edit Profile s
 
 ---
 
-## 🛠️ Installation & Setup
+##  Installation & Setup
 
 Follow these steps to run both the backend and frontend development servers.
 
@@ -108,9 +108,9 @@ Follow these steps to run both the backend and frontend development servers.
 
 ---
 
-## 🔄 How it Works (Proxy Setup)
+##  How it Works (Proxy Setup)
 
 *   The frontend uses relative paths for API endpoints (e.g. `/api/`, `/ws/`).
 *   Vite is configured with a development proxy in `vite.config.js` which automatically routes:
-    *   `/api` ➡️ `http://127.0.0.1:8000` (HTTP endpoints)
-    *   `/ws` ➡️ `ws://127.0.0.1:8000` (WebSocket channels)
+    *   `/api`  `http://127.0.0.1:8000` (HTTP endpoints)
+    *   `/ws`  `ws://127.0.0.1:8000` (WebSocket channels)
